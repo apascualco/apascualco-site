@@ -7,7 +7,6 @@ import StructuredData from '../../components/StructuredData.astro';
 import { SITE_DESCRIPTION, SITE_TITLE } from '../../consts';
 import Footer from '../../components/Footer.astro';
 import Header from '../../components/Header.astro';
-import Hero from '../../components/Hero.astro';
 import PostTable from '../../components/PostTable.astro';
 const posts: CollectionEntry<'blog'>[] = (await getCollection('blog')).sort(
   (a, b) => a.data.pubDate.valueOf() - b.data.pubDate.valueOf()
@@ -23,9 +22,8 @@ const posts: CollectionEntry<'blog'>[] = (await getCollection('blog')).sort(
   <body>
     <Header lang="en" />
     <main id="main-content">
-      <Hero lang="en" />
       <section class="home-section" id="writing">
-        <h2 class="section-title">Writing</h2>
+        <h1 class="section-title">Articles</h1>
         <PostTable posts={posts} lang="en" />
       </section>
     </main>

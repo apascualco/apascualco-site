@@ -3,11 +3,8 @@ export type Lang = 'es' | 'en';
 export const translations = {
   es: {
     skipToContent: 'Saltar al contenido',
-    aboutAndCV: 'Perfil',
-    tagline: 'Senior Backend Engineer · IA y backend en producción',
-    heroTitle: 'Llevo sistemas de IA y backend a producción.',
-    heroIntro:
-      'Soy Senior Backend Engineer y llevo más de 12 años construyendo sistemas distribuidos. Hoy, en Acai Travel, diseño y construyo sistemas de IA que funcionan en producción: LLMs, flujos agénticos y todo lo necesario para poder fiarse de ellos. Aquí comparto lo que construyo y lo que voy aprendiendo por el camino.',
+    aboutBeforeCV: 'Sobre mí y ',
+    tagline: 'Senior Backend Engineer · Sistemas LLM en producción',
     writing: 'Artículos',
     featured: 'Destacado',
     minRead: 'min de lectura',
@@ -18,12 +15,9 @@ export const translations = {
   },
   en: {
     skipToContent: 'Skip to content',
-    aboutAndCV: 'Profile',
-    tagline: 'Senior Backend Engineer · Production AI & backend systems',
-    heroTitle: 'I bring AI and backend systems into production.',
-    heroIntro:
-      "I'm a Senior Backend Engineer and I've spent more than 12 years building distributed systems. Today, at Acai Travel, I design and build AI systems that run in production: LLMs, agentic workflows and everything you need to be able to trust them. Here I share what I build and what I learn along the way.",
-    writing: 'Writing',
+    aboutBeforeCV: 'About & ',
+    tagline: 'Senior Backend Engineer · LLM systems in production',
+    writing: 'Articles',
     featured: 'Featured',
     minRead: 'min read',
     tableTitle: 'title',
